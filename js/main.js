@@ -313,10 +313,16 @@ var reviews =document.getElementById("reviews");
 
 if (localStorage.getItem("meal") == null) {
     localStorage.setItem("meal", JSON.stringify(meals));
-    display()
 }
 let allMeals = JSON.parse(localStorage.getItem("meal"));
+let random = Math.floor(Math.random() * allMeals.length);
+ display(allMeals[random]);
 
+
+function randomMeal() {
+    let random = Math.floor(Math.random() * allMeals.length);
+    display(allMeals[random]);
+}
 function display(meal){
  mealTitle.innerHTML = meal.name;
  mealDescription.innerHTML=meal.description;
@@ -422,11 +428,3 @@ nutrition.innerHTML = `
 }
 
 
-let random = Math.floor(Math.random() * allMeals.length);
- display(allMeals[random]);
-
-
-function randomMeal() {
-    let random = Math.floor(Math.random() * allMeals.length);
-    display(allMeals[random]);
-}
