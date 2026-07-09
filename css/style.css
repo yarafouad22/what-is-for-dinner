@@ -1,0 +1,278 @@
+
+*{
+     text-decoration: none;
+}
+.nav-pills .nav-link.active, .nav-pills .show>.nav-link {
+    background-color: white;
+    color: #F54A00;
+    border-bottom: #F54A00 1px solid;
+    border-radius: 0px;
+}
+.nav-pills .nav-link, .nav-pills .show>.nav-link {
+    color: rgba(0, 0, 0, 0.616);
+    
+}
+
+.navbar{
+    z-index: 9999;
+}
+
+ .nav-head h2{
+    font-size: 24px; 
+     color: black;
+     margin-bottom: 1px;
+   
+ }
+ .nav-head p{
+    font-size: 12px;
+     color: #957282;
+ }
+
+.nav-pills{
+    border-bottom: 1px solid #e7e7e7;
+    margin-right: 40px;
+}
+.Services{background-color: #FFFBEA;
+}
+.all-content{
+    height: auto;
+    border-radius: 12px;
+    margin-top: 50px;
+    border: #FFEDD4 1px solid;
+    background-color: white;
+     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+.green{
+    background-color: #DBFCE7;
+    color: #398264;
+    font-size: 12px;
+   margin-top: 40px;
+}
+.blue{
+    background-color:#DBEAFE;
+    color: blue;
+    font-size: 12px;
+    margin-top: 40px;
+}
+.orange{
+    margin-right: 10px;
+    background-color: #ffd6a8c2;
+    color: #F54A00;
+    border-radius: 12px;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    margin-left: 5px;
+}
+.orange:hover{
+    background-color: #ffd6a8;
+    color: #F54A00;
+}
+.tab-content ol{
+    background-color:#FFF9EC;
+    border-radius: 12px;
+    margin-right: 20px;  
+}
+.tab-content li{
+    padding-top: 5px;
+   padding-bottom: 20px;
+   
+}
+.tab-content ol{
+   overflow-y: scroll;
+   height: 240px;
+   
+}
+
+
+.circle{
+    background-color: #F54A00;
+    color: white;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.nav-img img{
+ width:40px;
+    height:40px;
+border-radius: 50%;
+}
+.nav-img {
+border-radius: 50%;
+border: #F54A00 2px solid;
+}
+.oran{
+    margin-left: 5px;
+    font-size: 21px;
+    cursor: pointer;
+}
+.oran:hover{
+    color: #F54A00;
+}
+.style-h2{
+    margin-top: 20px;
+    font-size: 20px;
+}
+.style-p{
+    font-size: 15px;
+}
+.left-content img{ 
+    margin-top: 0px;
+    padding-top: 0px;
+    height: 100%;
+    object-fit: cover;
+   border-top-left-radius: 12px;
+   border-bottom-left-radius: 12px;
+}
+.nav-left{
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+.hide{
+    display: none;
+}
+
+.nutrition-box{
+    background: #f5f5f5;
+    border-radius: 15px;
+    padding: 18px;
+    margin-right: 10px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icon-box{
+    width: 50px;
+    height: 50px;
+    background: #FEF9C2;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    color: #ff7b00;
+}
+
+.nutrition-box small{
+    color: gray;
+    display: block;
+}
+
+.nutrition-box h5{
+    margin: 0;
+    font-weight: 700;
+}
+.btn-card{
+  width: 100%;  
+}
+.btn-card1{
+    margin: auto;
+  background: linear-gradient(
+    to left,
+    #E80004 20%,
+    #F44600 50%,
+    #FF7A00 100%
+);
+   color: #eee;
+   margin-bottom: 20px;
+   transition: 0.2s ease-in-out;
+   border-radius: 12px;
+   font-size: 18px;
+}
+
+.btn-card1:hover{
+    margin: auto;
+  background: linear-gradient(
+    to left,
+    #a50003 20%,
+    #c93901 50%,
+    #e66f00 100%
+);
+transform: scale(1.05);
+   color: #eee;
+   margin-bottom: 20px;
+}
+
+.badg{
+    top: 20px;
+    left: 5px;
+    width: 140px;
+    height: 30px;
+    text-align: center;
+}
+.badg p{
+   margin-top: 13px;
+}
+.badg h5{
+   margin-top: 5px;
+}
+.box h5{
+    margin-top: 0px;
+    font-size: 14px;
+}
+.box p{
+    margin-bottom: 1px;
+    font-size: 14px;
+}
+.ingredients-list,#instructionsList,#tipsList{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.ingredient-item{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 1px;
+}
+.ingredient-number{
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background: #ff7a00;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.instructions-number{
+    background-color: #F44600;
+    width: 35px;
+    height: 35px;
+    border-radius: 12px;
+    color: white;
+    padding: 10px 20px;
+    font-size: 20px;
+}
+
+.chefTips-number{
+    width: 25px;
+    height: 25px;
+    background-color: #F44600;
+    border-radius: 50%;
+    padding: 1px 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.box-tips{
+    padding: 10px;
+width: 550px;
+    height: 60px;
+     display: flex;
+     gap: 5px;
+     align-items: center;
+    background-color: #FFFBEB;
+    border-left: #e66f00 3px solid;
+    border-radius: 12px;
+}

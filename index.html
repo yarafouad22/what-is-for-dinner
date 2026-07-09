@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game</title>
+    <link rel="shortcut icon" href="./photo/download.svg" type="image/jpeg">
+    <link rel="stylesheet" href="./css/respon.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Days+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./media/style.css">
+</head>
+<body  data-bs-spy="scroll" data-bs-target="#navbar-example">
+  <nav class="navbar navbar-expand-lg bg-white border-bottom">
+  <div class="container">
+
+    <a class="navbar-brand d-flex gap-2" href="#">
+      <a class="navbar-brand d-flex gap-2">
+         <div class=" rounded-circle circle "> 
+          <i class="fa-solid fa-utensils"></i> 
+        </div>
+         <div class="nav-head">
+           <h2>What's For Dinner</h2> 
+           <p>Your daily meal inspiration</p>
+           </div> 
+            </a>
+    <button class="navbar-toggler" type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navbarMenu">
+
+      <div class="nav-left">
+        <div class="d-flex nav-item-icon">
+          <i class="fa-solid fa-bookmark oran"> </i> 
+          <h6 class="hide">save</h6>
+        </div>
+        <div class="d-flex nav-item-icon">
+          <i class="fa-regular fa-clock oran"></i>
+          <h6 class="hide">recent</h6>
+        </div>
+        <div class="d-flex nav-item-icon">
+          <i class="fa-solid fa-gear oran"></i>
+          <h6 class="hide">setting</h6> 
+        </div>
+          <div class="d-flex nav-item-icon">
+            <div class="nav-img">
+              <img src="./photo/imgi_26_avatar-4-BCbP093U.png" alt="">
+            </div>
+            <h6 class="hide pt-2">profile</h6>
+          </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</nav>
+<section class="Services pt-1 pb-5" id="Services" >
+      <div class="container">
+     <div class="tab-content">
+      <div class="all-content">
+        <div class="row">
+            <div class="col-md-5 left-content">
+              <div class="position-relative z-1 h-100">
+                <img id="mealImage" class="img-fluid" alt="Meal image">
+               <div class="d-flex justify-content-evenly align-items-center badg bg-white position-absolute rounded-pill z-3">
+    <i class="fa-solid fa-star" style="color: rgb(255,212,59);"></i>
+    <h5 id="rating"></h5>
+    <p id="reviews"></p>
+</div>
+
+<div class="d-flex justify-content-evenly bg-white position-absolute bottom-0 w-75 mb-4 ms-5 box rounded-4">
+    <div class="d-flex justify-content-center align-items-center flex-column py-2">
+      <i class="fa-solid fa-clock" style="color: rgb(255, 212, 59);"></i>
+        <p>Prep Time</p>
+        <h5 id="prepTime"></h5>
+    </div>
+
+     <div class="d-flex justify-content-center align-items-center flex-column py-2">
+      <i class="fa-solid fa-fire-burner" style="color: rgb(255, 104, 59);"></i>
+        <p>Cook Time</p>
+        <h5 id="cookTime"></h5>
+    </div>
+
+     <div class="d-flex justify-content-center align-items-center flex-column py-2">
+      <i class="fa-solid fa-users" style="color: rgb(116, 192, 252);"></i>
+        <p>Servings</p>
+        <h5 id="servings"></h5>
+    </div>
+</div>
+              </div>
+            </div>
+            <div class="col-md-7 right-content">
+                  <div class="d-flex gap-1">
+            <h4 class="green rounded-3 p-1"  id="difficulty"></h4>
+            <h4 class="blue rounded-3 p-1" id="cuisine"></h4>
+        </div>
+        <div class="d-flex justify-content-between">
+            <div class=" mt-2">
+                <h2 id="mealTitle" class="style-h2"></h2>
+                <p id="mealDescription" class="style-p"></p>
+            </div>
+            <div class="d-flex">
+               <div class="orange"><i class="fa-solid fa-bookmark"></i></div>
+               <div class="orange"><i class="fa-solid fa-share-nodes"></i></div>
+            </div>
+        </div>
+           <ul class="nav nav-pills  justify-content-center mb-4 mt-5">
+  <li class="nav-item">
+    <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#Ingredients">
+      <i class="fa-solid fa-list-check"></i> Ingredients
+    </button>
+  </li>
+  <li class="nav-item">
+    <button class="nav-link" data-bs-toggle="pill" data-bs-target="#Instructions">
+      <i class="fa-solid fa-book-open"></i> Instructions
+    </button>
+  </li>
+
+  <li class="nav-item">
+    <button class="nav-link" data-bs-toggle="pill" data-bs-target="#nutrition">
+     <i class="fa-solid fa-chart-pie"></i> Nutrition
+    </button>
+  </li>
+
+  <li class="nav-item">
+    <button class="nav-link" data-bs-toggle="pill" data-bs-target="#chefTips">
+     <i class="fa-solid fa-lightbulb"></i> Chef's Tips
+    </button>
+  </li>
+           </ul> 
+           
+
+           <div class="tab-content">
+    <div class="tab-pane fade show active" id="Ingredients">
+        <ol id="ingredientsList" >
+          
+        </ol>
+    </div>
+
+    <div class="tab-pane fade" id="Instructions">
+        <ul id="instructionsList"></ul>
+    </div>
+
+    <div class="tab-pane fade my-5" id="nutrition">
+        <div id="nutritionInfo" >
+          
+        </div>
+    </div>
+
+    <div class="tab-pane fade" id="chefTips">
+        <ul id="tipsList"></ul>
+    </div>
+
+            </div>
+<hr class="w-75 mx-5"/>
+  <div class="btn-card">
+    <button class="btn btn-card1" onclick="randomMeal()" id="randomMeal"><i class="fa-solid fa-repeat"></i> Try Another Recipe</button>
+     </div>
+  </div>
+        </div>
+     
+    </section>
+</body>
+  
+<script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
